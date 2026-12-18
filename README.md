@@ -1,11 +1,12 @@
-# 🛡️ Blue Team Detection & Threat Intelligence Lab
+#Blue Team Detection & Threat Intelligence Lab👽
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Blue%20Team-blue?style=for-the-badge](https://img.shields.io/badge/Focus-Blue%20Team-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/SOC-Analysis-success?style=for-the-badge](https://img.shields.io/badge/SOC-Analysis-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge-Threat-Hunting-red?style=for-the-badge](https://img.shields.io/badge-Threat-Hunting-red?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge-Detection-Engineering-purple?style=for-the-badge](https://img.shields.io/badge-Detection-Engineering-purple?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Blue%20Team-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SOC-Analysis-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Threat-Hunting-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Detection-Engineering-purple?style=for-the-badge" />
+</p>
+
 
 ## 📌 About This Project
 
