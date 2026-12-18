@@ -1,4 +1,4 @@
-#Blue Team Detection & Threat Intelligence Lab👽
+# Blue Team Detection & Threat Intelligence Lab👽
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Blue%20Team-blue?style=for-the-badge" />
