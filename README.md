@@ -8,7 +8,7 @@
 </p>
 
 
-## 📌 About This Project
+##  About This Project
 
 This repository is a hands-on **Blue Team Detection and Threat Intelligence Lab** designed to develop and demonstrate practical cybersecurity skills in Security Operations Center (SOC) analysis, threat hunting, detection engineering, and incident response.
 
@@ -16,7 +16,7 @@ The project focuses on investigating security events, analyzing logs, identifyin
 
 **All activities are performed using a local workstation, open-source tools, public datasets, and controlled synthetic scenarios. No virtual machines are required.**
 
-## 🎯 Objectives
+##  Objectives
 
 - Develop practical SOC Analyst skills.
 - Analyze authentication and network security logs.
@@ -28,7 +28,7 @@ The project focuses on investigating security events, analyzing logs, identifyin
 - Document incident investigations and detection methodologies.
 - Build a professional and reproducible Blue Team portfolio.
 
-## 🧰 Tools & Technologies
+##  Tools & Technologies
 
 | Category              | Tools                                         |
 | --------------------- | --------------------------------------------- |
@@ -44,7 +44,7 @@ The project focuses on investigating security events, analyzing logs, identifyin
 
 *Tools will be introduced progressively according to each investigation's requirements.*
 
-## 🏗️ Repository Structure
+##  Repository Structure
 
 ```text
 blue-team-detection-threat-intelligence/
@@ -81,7 +81,7 @@ blue-team-detection-threat-intelligence/
     └── tools.md
 ```
 
-## 🔍 Project Modules
+##  Project Modules
 
 ### 1. Log Analysis
 
@@ -165,7 +165,7 @@ Planned capabilities:
 - CSV and JSON processing.
 - Automated investigation reports.
 
-## 📊 Investigation Methodology
+##  Investigation Methodology
 
 Each investigation follows a structured workflow:
 
@@ -235,7 +235,7 @@ All investigations are conducted using public datasets, synthetic logs, or contr
 
 No unauthorized access, malicious activity, or testing against third-party systems is intended.
 
-## 🚀 Project Status
+##  Project Status
 
 **Status:** In Development
 
